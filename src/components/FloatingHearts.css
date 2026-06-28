@@ -1,0 +1,14 @@
+.hearts-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.heart-particle {
+  position: absolute;
+  bottom: 0;
+  user-select: none;
+  will-change: transform, opacity;
+}

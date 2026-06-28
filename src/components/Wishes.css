@@ -1,0 +1,81 @@
+.wishes {
+  position: relative;
+  z-index: 1;
+  padding: 6rem 1.5rem;
+  background: #fff;
+}
+
+.wishes__header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.wishes__tag {
+  display: inline-block;
+  padding: 0.3rem 1.1rem;
+  border-radius: 50px;
+  background: var(--pink-light);
+  color: var(--pink-deep);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.wishes__title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: var(--text-dark);
+  margin-bottom: 0.8rem;
+}
+
+.wishes__lead {
+  color: var(--text-mid);
+  font-size: 1.05rem;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── grid ── */
+.wishes__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.6rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.wish-card {
+  background: linear-gradient(145deg, #fff5fb, #fce4f3);
+  border: 1px solid #f8c8e8;
+  border-radius: 20px;
+  padding: 2rem 1.8rem;
+  text-align: center;
+  transition: transform 0.25s, box-shadow 0.25s;
+  cursor: default;
+}
+
+.wish-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(233, 30, 140, 0.12);
+}
+
+.wish-card__icon {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+.wish-card__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--pink-deep);
+  margin-bottom: 0.7rem;
+}
+
+.wish-card__text {
+  color: var(--text-mid);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}

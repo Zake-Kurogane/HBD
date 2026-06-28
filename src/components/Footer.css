@@ -1,0 +1,67 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  background: linear-gradient(135deg, #3d1c3d, #6a1b5a);
+  color: #fff;
+  overflow: hidden;
+}
+
+/* ── candles ── */
+.footer__candles {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.candle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.candle__flame {
+  width: 10px;
+  height: 18px;
+  background: radial-gradient(ellipse at 50% 80%, #fff7aa, #f9ca24 40%, #ff6b35 80%, transparent);
+  border-radius: 50% 50% 30% 30% / 60% 60% 40% 40%;
+  transform-origin: bottom center;
+  will-change: transform;
+  filter: blur(0.5px);
+}
+
+.candle__body {
+  width: 14px;
+  height: 40px;
+  background: linear-gradient(180deg, #ff85b3, #e91e8c);
+  border-radius: 3px 3px 2px 2px;
+  box-shadow: inset -2px 0 4px rgba(0,0,0,0.15);
+}
+
+/* ── text ── */
+.footer__msg {
+  font-size: 1.1rem;
+  opacity: 0.85;
+  margin-bottom: 0.6rem;
+}
+
+.footer__hbd {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  background: linear-gradient(135deg, #ffd6e7, #f9ca24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.footer__love {
+  font-size: 0.9rem;
+  opacity: 0.6;
+  letter-spacing: 0.04em;
+}

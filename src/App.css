@@ -1,0 +1,32 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --pink-light: #ffd6e7;
+  --pink: #ff85b3;
+  --pink-deep: #e91e8c;
+  --purple: #9b59b6;
+  --gold: #f9ca24;
+  --cream: #fff9f0;
+  --text-dark: #3d1c3d;
+  --text-mid: #7a4f7a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  position: relative;
+}
